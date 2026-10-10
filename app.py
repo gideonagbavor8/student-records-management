@@ -6,6 +6,8 @@ from pathlib import Path
 from flask import Flask, jsonify, render_template, request
 
 
+import utils.transport
+import utils.session
 BASE_DIR = Path(__file__).resolve().parent
 DATABASE = Path(os.environ.get("STUDENT_RECORDS_DATABASE", BASE_DIR / "instance" / "students.db"))
 
